@@ -1,0 +1,54 @@
+[
+  {
+    "code": "3293",
+    "name": "鈊象",
+    "market": "TPEx",
+    "foreignRank": 79,
+    "trustRank": 26,
+    "foreignAmt": 113469288,
+    "trustAmt": 546736500,
+    "close": 817.0,
+    "cashDiv": true,
+    "cashDivAmt": 42.0,
+    "divYear": 2020
+  },
+  {
+    "code": "1477",
+    "name": "聚陽",
+    "market": "TWSE",
+    "foreignRank": 73,
+    "trustRank": 56,
+    "foreignAmt": 132442716,
+    "trustAmt": 121764067,
+    "close": 249.0,
+    "cashDiv": true,
+    "cashDivAmt": 9.0,
+    "divYear": 2025
+  },
+  {
+    "code": "3029",
+    "name": "零壹",
+    "market": "TWSE",
+    "foreignRank": 53,
+    "trustRank": 97,
+    "foreignAmt": 242036629,
+    "trustAmt": 20881371,
+    "close": 131.0,
+    "cashDiv": true,
+    "cashDivAmt": 5.5,
+    "divYear": 2025
+  },
+  {
+    "code": "9933",
+    "name": "中鼎",
+    "market": "TWSE",
+    "foreignRank": 99,
+    "trustRank": 63,
+    "foreignAmt": 84437331,
+    "trustAmt": 98595558,
+    "close": 58.6,
+    "cashDiv": true,
+    "cashDivAmt": 0.8,
+    "divYear": 2025
+  }
+]
