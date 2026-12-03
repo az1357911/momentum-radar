@@ -1,0 +1,28 @@
+[
+  {
+    "code": "2603",
+    "name": "長榮",
+    "market": "TWSE",
+    "foreignRank": 2,
+    "trustRank": 78,
+    "foreignAmt": 2494782798,
+    "trustAmt": 22774574,
+    "close": 269.5,
+    "cashDiv": true,
+    "cashDivAmt": 16.0,
+    "divYear": 2025
+  },
+  {
+    "code": "9933",
+    "name": "中鼎",
+    "market": "TWSE",
+    "foreignRank": 56,
+    "trustRank": 100,
+    "foreignAmt": 306058368,
+    "trustAmt": 8637035,
+    "close": 61.5,
+    "cashDiv": true,
+    "cashDivAmt": 0.8,
+    "divYear": 2025
+  }
+]
