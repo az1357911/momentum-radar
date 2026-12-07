@@ -1,0 +1,15 @@
+[
+  {
+    "code": "8099",
+    "name": "大世科",
+    "market": "TPEx",
+    "foreignRank": 65,
+    "trustRank": 24,
+    "foreignAmt": 92126773,
+    "trustAmt": 86225960,
+    "close": 206.0,
+    "cashDiv": true,
+    "cashDivAmt": 1.35,
+    "divYear": 2020
+  }
+]

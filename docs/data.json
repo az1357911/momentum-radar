@@ -1,65 +1,26 @@
 {
-  "generatedAt": "2026-12-05 02:36",
-  "refDate": "2026-12-04",
+  "generatedAt": "2026-12-08 07:35",
+  "refDate": "2026-12-07",
   "windowDates": [
-    "2026-11-27",
     "2026-11-30",
     "2026-12-01",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-07"
   ],
   "today": [
     {
-      "code": "3661",
-      "name": "世芯-KY",
-      "market": "TWSE",
-      "foreignRank": 1,
-      "trustRank": 8,
-      "foreignAmt": 2705804530,
-      "trustAmt": 1545318573,
-      "close": 4220.0,
+      "code": "8099",
+      "name": "大世科",
+      "market": "TPEx",
+      "foreignRank": 65,
+      "trustRank": 24,
+      "foreignAmt": 92126773,
+      "trustAmt": 86225960,
+      "close": 206.0,
       "cashDiv": true,
-      "cashDivAmt": 34.17,
-      "divYear": 2025
-    },
-    {
-      "code": "2603",
-      "name": "長榮",
-      "market": "TWSE",
-      "foreignRank": 17,
-      "trustRank": 43,
-      "foreignAmt": 472880788,
-      "trustAmt": 56539173,
-      "close": 266.5,
-      "cashDiv": true,
-      "cashDivAmt": 16.0,
-      "divYear": 2025
-    },
-    {
-      "code": "2548",
-      "name": "華固",
-      "market": "TWSE",
-      "foreignRank": 63,
-      "trustRank": 67,
-      "foreignAmt": 60632627,
-      "trustAmt": 17521702,
-      "close": 98.1,
-      "cashDiv": true,
-      "cashDivAmt": 8.0,
-      "divYear": 2025
-    },
-    {
-      "code": "9933",
-      "name": "中鼎",
-      "market": "TWSE",
-      "foreignRank": 50,
-      "trustRank": 87,
-      "foreignAmt": 94486701,
-      "trustAmt": 8810839,
-      "close": 61.5,
-      "cashDiv": true,
-      "cashDivAmt": 0.8,
-      "divYear": 2025
+      "cashDivAmt": 1.35,
+      "divYear": 2020
     }
   ],
   "streak": [
@@ -174,7 +135,19 @@
       "cashDiv": true,
       "cashDivAmt": 8.0,
       "count": 1
+    },
+    {
+      "code": "8099",
+      "name": "大世科",
+      "market": "TPEx",
+      "days": [
+        "2026-12-07"
+      ],
+      "lastClose": 206.0,
+      "cashDiv": true,
+      "cashDivAmt": 1.35,
+      "count": 1
     }
   ],
-  "totalRecords": 104
+  "totalRecords": 105
 }
