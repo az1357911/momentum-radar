@@ -1,0 +1,28 @@
+[
+  {
+    "code": "6446",
+    "name": "藥華藥",
+    "market": "TWSE",
+    "foreignRank": 6,
+    "trustRank": 37,
+    "foreignAmt": 860502150,
+    "trustAmt": 40392593,
+    "close": 1315.0,
+    "cashDiv": false,
+    "cashDivAmt": 0,
+    "divYear": 2019
+  },
+  {
+    "code": "3293",
+    "name": "鈊象",
+    "market": "TPEx",
+    "foreignRank": 41,
+    "trustRank": 27,
+    "foreignAmt": 173786006,
+    "trustAmt": 55247280,
+    "close": 817.0,
+    "cashDiv": true,
+    "cashDivAmt": 42.0,
+    "divYear": 2020
+  }
+]
