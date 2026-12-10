@@ -1,0 +1,28 @@
+[
+  {
+    "code": "3293",
+    "name": "鈊象",
+    "market": "TPEx",
+    "foreignRank": 20,
+    "trustRank": 33,
+    "foreignAmt": 233667789,
+    "trustAmt": 56800800,
+    "close": 818.0,
+    "cashDiv": true,
+    "cashDivAmt": 42.0,
+    "divYear": 2020
+  },
+  {
+    "code": "4174",
+    "name": "浩鼎",
+    "market": "TPEx",
+    "foreignRank": 48,
+    "trustRank": 55,
+    "foreignAmt": 59243721,
+    "trustAmt": 23085450,
+    "close": 90.6,
+    "cashDiv": false,
+    "cashDivAmt": 0,
+    "divYear": 2019
+  }
+]

@@ -1,69 +1,42 @@
 {
-  "generatedAt": "2026-12-09 05:41",
-  "refDate": "2026-12-08",
+  "generatedAt": "2026-12-10 08:30",
+  "refDate": "2026-12-09",
   "windowDates": [
-    "2026-12-01",
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "today": [
     {
-      "code": "6446",
-      "name": "藥華藥",
-      "market": "TWSE",
-      "foreignRank": 6,
-      "trustRank": 37,
-      "foreignAmt": 860502150,
-      "trustAmt": 40392593,
-      "close": 1315.0,
-      "cashDiv": false,
-      "cashDivAmt": 0,
-      "divYear": 2019
-    },
-    {
       "code": "3293",
       "name": "鈊象",
       "market": "TPEx",
-      "foreignRank": 41,
-      "trustRank": 27,
-      "foreignAmt": 173786006,
-      "trustAmt": 55247280,
-      "close": 817.0,
+      "foreignRank": 20,
+      "trustRank": 33,
+      "foreignAmt": 233667789,
+      "trustAmt": 56800800,
+      "close": 818.0,
       "cashDiv": true,
       "cashDivAmt": 42.0,
       "divYear": 2020
+    },
+    {
+      "code": "4174",
+      "name": "浩鼎",
+      "market": "TPEx",
+      "foreignRank": 48,
+      "trustRank": 55,
+      "foreignAmt": 59243721,
+      "trustAmt": 23085450,
+      "close": 90.6,
+      "cashDiv": false,
+      "cashDivAmt": 0,
+      "divYear": 2019
     }
   ],
   "streak": [
-    {
-      "code": "9933",
-      "name": "中鼎",
-      "market": "TWSE",
-      "days": [
-        "2026-12-01",
-        "2026-12-03",
-        "2026-12-04"
-      ],
-      "lastClose": 61.5,
-      "cashDiv": true,
-      "cashDivAmt": 0.8,
-      "count": 3
-    },
-    {
-      "code": "3293",
-      "name": "鈊象",
-      "market": "TPEx",
-      "days": [
-        "2026-12-01",
-        "2026-12-08"
-      ],
-      "lastClose": 817.0,
-      "cashDiv": true,
-      "cashDivAmt": 42.0,
-      "count": 2
-    },
     {
       "code": "2603",
       "name": "長榮",
@@ -78,28 +51,30 @@
       "count": 2
     },
     {
-      "code": "1477",
-      "name": "聚陽",
+      "code": "9933",
+      "name": "中鼎",
       "market": "TWSE",
       "days": [
-        "2026-12-01"
+        "2026-12-03",
+        "2026-12-04"
       ],
-      "lastClose": 249.0,
+      "lastClose": 61.5,
       "cashDiv": true,
-      "cashDivAmt": 9.0,
-      "count": 1
+      "cashDivAmt": 0.8,
+      "count": 2
     },
     {
-      "code": "3029",
-      "name": "零壹",
-      "market": "TWSE",
+      "code": "3293",
+      "name": "鈊象",
+      "market": "TPEx",
       "days": [
-        "2026-12-01"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "lastClose": 131.0,
+      "lastClose": 818.0,
       "cashDiv": true,
-      "cashDivAmt": 5.5,
-      "count": 1
+      "cashDivAmt": 42.0,
+      "count": 2
     },
     {
       "code": "3661",
@@ -148,7 +123,19 @@
       "cashDiv": false,
       "cashDivAmt": 0,
       "count": 1
+    },
+    {
+      "code": "4174",
+      "name": "浩鼎",
+      "market": "TPEx",
+      "days": [
+        "2026-12-09"
+      ],
+      "lastClose": 90.6,
+      "cashDiv": false,
+      "cashDivAmt": 0,
+      "count": 1
     }
   ],
-  "totalRecords": 106
+  "totalRecords": 107
 }
