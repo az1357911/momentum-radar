@@ -1,0 +1,28 @@
+[
+  {
+    "code": "2412",
+    "name": "中華電",
+    "market": "TWSE",
+    "foreignRank": 48,
+    "trustRank": 19,
+    "foreignAmt": 123315230,
+    "trustAmt": 156880796,
+    "close": 168.5,
+    "cashDiv": true,
+    "cashDivAmt": 5.2,
+    "divYear": 2025
+  },
+  {
+    "code": "2474",
+    "name": "可成",
+    "market": "TWSE",
+    "foreignRank": 80,
+    "trustRank": 48,
+    "foreignAmt": 52680996,
+    "trustAmt": 46476397,
+    "close": 200.5,
+    "cashDiv": true,
+    "cashDivAmt": 7.0,
+    "divYear": 2025
+  }
+]

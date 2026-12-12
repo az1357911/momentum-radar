@@ -1,68 +1,42 @@
 {
-  "generatedAt": "2026-12-11 11:03",
-  "refDate": "2026-12-10",
+  "generatedAt": "2026-12-12 11:00",
+  "refDate": "2026-12-11",
   "windowDates": [
-    "2026-12-04",
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
   "today": [
-    {
-      "code": "6446",
-      "name": "藥華藥",
-      "market": "TWSE",
-      "foreignRank": 6,
-      "trustRank": 13,
-      "foreignAmt": 1062409861,
-      "trustAmt": 290006368,
-      "close": 1325.0,
-      "cashDiv": false,
-      "cashDivAmt": 0,
-      "divYear": 2019
-    },
-    {
-      "code": "3661",
-      "name": "世芯-KY",
-      "market": "TWSE",
-      "foreignRank": 8,
-      "trustRank": 41,
-      "foreignAmt": 967861017,
-      "trustAmt": 56240243,
-      "close": 4160.0,
-      "cashDiv": true,
-      "cashDivAmt": 34.17,
-      "divYear": 2025
-    },
     {
       "code": "2412",
       "name": "中華電",
       "market": "TWSE",
-      "foreignRank": 20,
-      "trustRank": 38,
-      "foreignAmt": 454933820,
-      "trustAmt": 57773608,
-      "close": 169.0,
+      "foreignRank": 48,
+      "trustRank": 19,
+      "foreignAmt": 123315230,
+      "trustAmt": 156880796,
+      "close": 168.5,
       "cashDiv": true,
       "cashDivAmt": 5.2,
+      "divYear": 2025
+    },
+    {
+      "code": "2474",
+      "name": "可成",
+      "market": "TWSE",
+      "foreignRank": 80,
+      "trustRank": 48,
+      "foreignAmt": 52680996,
+      "trustAmt": 46476397,
+      "close": 200.5,
+      "cashDiv": true,
+      "cashDivAmt": 7.0,
       "divYear": 2025
     }
   ],
   "streak": [
-    {
-      "code": "3661",
-      "name": "世芯-KY",
-      "market": "TWSE",
-      "days": [
-        "2026-12-04",
-        "2026-12-10"
-      ],
-      "lastClose": 4160.0,
-      "cashDiv": true,
-      "cashDivAmt": 34.17,
-      "count": 2
-    },
     {
       "code": "6446",
       "name": "藥華藥",
@@ -90,40 +64,17 @@
       "count": 2
     },
     {
-      "code": "2603",
-      "name": "長榮",
+      "code": "2412",
+      "name": "中華電",
       "market": "TWSE",
       "days": [
-        "2026-12-04"
+        "2026-12-10",
+        "2026-12-11"
       ],
-      "lastClose": 266.5,
+      "lastClose": 168.5,
       "cashDiv": true,
-      "cashDivAmt": 16.0,
-      "count": 1
-    },
-    {
-      "code": "2548",
-      "name": "華固",
-      "market": "TWSE",
-      "days": [
-        "2026-12-04"
-      ],
-      "lastClose": 98.1,
-      "cashDiv": true,
-      "cashDivAmt": 8.0,
-      "count": 1
-    },
-    {
-      "code": "9933",
-      "name": "中鼎",
-      "market": "TWSE",
-      "days": [
-        "2026-12-04"
-      ],
-      "lastClose": 61.5,
-      "cashDiv": true,
-      "cashDivAmt": 0.8,
-      "count": 1
+      "cashDivAmt": 5.2,
+      "count": 2
     },
     {
       "code": "8099",
@@ -150,17 +101,29 @@
       "count": 1
     },
     {
-      "code": "2412",
-      "name": "中華電",
+      "code": "3661",
+      "name": "世芯-KY",
       "market": "TWSE",
       "days": [
         "2026-12-10"
       ],
-      "lastClose": 169.0,
+      "lastClose": 4160.0,
       "cashDiv": true,
-      "cashDivAmt": 5.2,
+      "cashDivAmt": 34.17,
+      "count": 1
+    },
+    {
+      "code": "2474",
+      "name": "可成",
+      "market": "TWSE",
+      "days": [
+        "2026-12-11"
+      ],
+      "lastClose": 200.5,
+      "cashDiv": true,
+      "cashDivAmt": 7.0,
       "count": 1
     }
   ],
-  "totalRecords": 108
+  "totalRecords": 109
 }
