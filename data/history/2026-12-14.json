@@ -1,0 +1,41 @@
+[
+  {
+    "code": "3661",
+    "name": "世芯-KY",
+    "market": "TWSE",
+    "foreignRank": 6,
+    "trustRank": 6,
+    "foreignAmt": 2100473940,
+    "trustAmt": 874566486,
+    "close": 4090.0,
+    "cashDiv": true,
+    "cashDivAmt": 34.17,
+    "divYear": 2025
+  },
+  {
+    "code": "2412",
+    "name": "中華電",
+    "market": "TWSE",
+    "foreignRank": 43,
+    "trustRank": 25,
+    "foreignAmt": 339090343,
+    "trustAmt": 171547620,
+    "close": 172.5,
+    "cashDiv": true,
+    "cashDivAmt": 5.2,
+    "divYear": 2025
+  },
+  {
+    "code": "4174",
+    "name": "浩鼎",
+    "market": "TPEx",
+    "foreignRank": 97,
+    "trustRank": 67,
+    "foreignAmt": 70323078,
+    "trustAmt": 29330400,
+    "close": 105.0,
+    "cashDiv": false,
+    "cashDivAmt": 0,
+    "divYear": 2019
+  }
+]
