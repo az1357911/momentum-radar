@@ -1,0 +1,15 @@
+[
+  {
+    "code": "3029",
+    "name": "零壹",
+    "market": "TWSE",
+    "foreignRank": 66,
+    "trustRank": 89,
+    "foreignAmt": 141667570,
+    "trustAmt": 35039057,
+    "close": 150.5,
+    "cashDiv": true,
+    "cashDivAmt": 5.5,
+    "divYear": 2025
+  }
+]
