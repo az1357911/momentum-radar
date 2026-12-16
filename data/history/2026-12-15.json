@@ -1,0 +1,54 @@
+[
+  {
+    "code": "2412",
+    "name": "中華電",
+    "market": "TWSE",
+    "foreignRank": 12,
+    "trustRank": 18,
+    "foreignAmt": 1114952962,
+    "trustAmt": 200769159,
+    "close": 172.5,
+    "cashDiv": true,
+    "cashDivAmt": 5.2,
+    "divYear": 2025
+  },
+  {
+    "code": "3661",
+    "name": "世芯-KY",
+    "market": "TWSE",
+    "foreignRank": 75,
+    "trustRank": 8,
+    "foreignAmt": 78991831,
+    "trustAmt": 351931621,
+    "close": 4090.0,
+    "cashDiv": true,
+    "cashDivAmt": 34.17,
+    "divYear": 2025
+  },
+  {
+    "code": "7717",
+    "name": "萊德光電-KY",
+    "market": "TPEx",
+    "foreignRank": 82,
+    "trustRank": 23,
+    "foreignAmt": 66049582,
+    "trustAmt": 126704160,
+    "close": 730.0,
+    "cashDiv": false,
+    "cashDivAmt": null,
+    "divYear": null
+  },
+  {
+    "code": "2474",
+    "name": "可成",
+    "market": "TWSE",
+    "foreignRank": 86,
+    "trustRank": 31,
+    "foreignAmt": 60527578,
+    "trustAmt": 91485569,
+    "close": 202.5,
+    "cashDiv": true,
+    "cashDivAmt": 7.0,
+    "divYear": 2025
+  }
+]
