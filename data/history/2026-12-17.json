@@ -1,0 +1,54 @@
+[
+  {
+    "code": "3661",
+    "name": "世芯-KY",
+    "market": "TWSE",
+    "foreignRank": 2,
+    "trustRank": 16,
+    "foreignAmt": 1798660996,
+    "trustAmt": 660580495,
+    "close": 4480.0,
+    "cashDiv": true,
+    "cashDivAmt": 34.17,
+    "divYear": 2025
+  },
+  {
+    "code": "6446",
+    "name": "藥華藥",
+    "market": "TWSE",
+    "foreignRank": 13,
+    "trustRank": 68,
+    "foreignAmt": 554116964,
+    "trustAmt": 73483949,
+    "close": 1260.0,
+    "cashDiv": false,
+    "cashDivAmt": 0,
+    "divYear": 2019
+  },
+  {
+    "code": "1477",
+    "name": "聚陽",
+    "market": "TWSE",
+    "foreignRank": 42,
+    "trustRank": 40,
+    "foreignAmt": 193758274,
+    "trustAmt": 188000220,
+    "close": 297.5,
+    "cashDiv": true,
+    "cashDivAmt": 9.0,
+    "divYear": 2025
+  },
+  {
+    "code": "6670",
+    "name": "復盛應用",
+    "market": "TWSE",
+    "foreignRank": 95,
+    "trustRank": 94,
+    "foreignAmt": 67801401,
+    "trustAmt": 34980987,
+    "close": 288.0,
+    "cashDiv": true,
+    "cashDivAmt": 16.0,
+    "divYear": 2025
+  }
+]
