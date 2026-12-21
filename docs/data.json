@@ -1,52 +1,52 @@
 {
-  "generatedAt": "2026-12-19 00:03",
-  "refDate": "2026-12-18",
+  "generatedAt": "2026-12-22 03:40",
+  "refDate": "2026-12-21",
   "windowDates": [
-    "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
   ],
   "today": [
     {
-      "code": "3105",
-      "name": "穩懋",
-      "market": "TPEx",
-      "foreignRank": 7,
-      "trustRank": 24,
-      "foreignAmt": 4599874939,
-      "trustAmt": 759801240,
-      "close": 586.0,
-      "cashDiv": true,
-      "cashDivAmt": 10.0,
-      "divYear": 2020
-    },
-    {
-      "code": "3661",
-      "name": "世芯-KY",
+      "code": "2412",
+      "name": "中華電",
       "market": "TWSE",
-      "foreignRank": 22,
-      "trustRank": 29,
-      "foreignAmt": 923874117,
-      "trustAmt": 461378012,
-      "close": 4585.0,
+      "foreignRank": 17,
+      "trustRank": 64,
+      "foreignAmt": 1195993370,
+      "trustAmt": 74643513,
+      "close": 172.5,
       "cashDiv": true,
-      "cashDivAmt": 34.17,
+      "cashDivAmt": 5.2,
       "divYear": 2025
     },
     {
-      "code": "2466",
-      "name": "冠西電",
+      "code": "6446",
+      "name": "藥華藥",
       "market": "TWSE",
-      "foreignRank": 74,
-      "trustRank": 76,
-      "foreignAmt": 171362218,
-      "trustAmt": 45792647,
-      "close": 405.0,
+      "foreignRank": 28,
+      "trustRank": 53,
+      "foreignAmt": 776380305,
+      "trustAmt": 113479183,
+      "close": 1290.0,
       "cashDiv": false,
       "cashDivAmt": 0,
-      "divYear": 2025
+      "divYear": 2019
+    },
+    {
+      "code": "3227",
+      "name": "原相",
+      "market": "TPEx",
+      "foreignRank": 71,
+      "trustRank": 90,
+      "foreignAmt": 161017954,
+      "trustAmt": 25756920,
+      "close": 208.0,
+      "cashDiv": true,
+      "cashDivAmt": 8.48,
+      "divYear": 2020
     }
   ],
   "streak": [
@@ -55,7 +55,6 @@
       "name": "世芯-KY",
       "market": "TWSE",
       "days": [
-        "2026-12-14",
         "2026-12-15",
         "2026-12-17",
         "2026-12-18"
@@ -63,15 +62,15 @@
       "lastClose": 4585.0,
       "cashDiv": true,
       "cashDivAmt": 34.17,
-      "count": 4
+      "count": 3
     },
     {
       "code": "2412",
       "name": "中華電",
       "market": "TWSE",
       "days": [
-        "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-21"
       ],
       "lastClose": 172.5,
       "cashDiv": true,
@@ -79,16 +78,17 @@
       "count": 2
     },
     {
-      "code": "4174",
-      "name": "浩鼎",
-      "market": "TPEx",
+      "code": "6446",
+      "name": "藥華藥",
+      "market": "TWSE",
       "days": [
-        "2026-12-14"
+        "2026-12-17",
+        "2026-12-21"
       ],
-      "lastClose": 105.0,
+      "lastClose": 1290.0,
       "cashDiv": false,
       "cashDivAmt": 0,
-      "count": 1
+      "count": 2
     },
     {
       "code": "7717",
@@ -124,18 +124,6 @@
       "lastClose": 150.5,
       "cashDiv": true,
       "cashDivAmt": 5.5,
-      "count": 1
-    },
-    {
-      "code": "6446",
-      "name": "藥華藥",
-      "market": "TWSE",
-      "days": [
-        "2026-12-17"
-      ],
-      "lastClose": 1260.0,
-      "cashDiv": false,
-      "cashDivAmt": 0,
       "count": 1
     },
     {
@@ -185,7 +173,19 @@
       "cashDiv": false,
       "cashDivAmt": 0,
       "count": 1
+    },
+    {
+      "code": "3227",
+      "name": "原相",
+      "market": "TPEx",
+      "days": [
+        "2026-12-21"
+      ],
+      "lastClose": 208.0,
+      "cashDiv": true,
+      "cashDivAmt": 8.48,
+      "count": 1
     }
   ],
-  "totalRecords": 114
+  "totalRecords": 115
 }
