@@ -1,0 +1,54 @@
+[
+  {
+    "code": "6446",
+    "name": "藥華藥",
+    "market": "TWSE",
+    "foreignRank": 12,
+    "trustRank": 24,
+    "foreignAmt": 894217191,
+    "trustAmt": 580172482,
+    "close": 1325.0,
+    "cashDiv": false,
+    "cashDivAmt": 0,
+    "divYear": 2019
+  },
+  {
+    "code": "2412",
+    "name": "中華電",
+    "market": "TWSE",
+    "foreignRank": 48,
+    "trustRank": 72,
+    "foreignAmt": 160876554,
+    "trustAmt": 63684738,
+    "close": 172.5,
+    "cashDiv": true,
+    "cashDivAmt": 5.2,
+    "divYear": 2025
+  },
+  {
+    "code": "2207",
+    "name": "和泰車",
+    "market": "TWSE",
+    "foreignRank": 75,
+    "trustRank": 76,
+    "foreignAmt": 73066749,
+    "trustAmt": 55379918,
+    "close": 569.0,
+    "cashDiv": true,
+    "cashDivAmt": 20.0,
+    "divYear": 2025
+  },
+  {
+    "code": "3227",
+    "name": "原相",
+    "market": "TPEx",
+    "foreignRank": 83,
+    "trustRank": 99,
+    "foreignAmt": 66249692,
+    "trustAmt": 11305980,
+    "close": 209.5,
+    "cashDiv": true,
+    "cashDivAmt": 8.48,
+    "divYear": 2020
+  }
+]
