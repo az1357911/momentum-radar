@@ -1,0 +1,41 @@
+[
+  {
+    "code": "6446",
+    "name": "藥華藥",
+    "market": "TWSE",
+    "foreignRank": 14,
+    "trustRank": 13,
+    "foreignAmt": 1429636159,
+    "trustAmt": 1104464091,
+    "close": 1445.0,
+    "cashDiv": false,
+    "cashDivAmt": 0,
+    "divYear": 2019
+  },
+  {
+    "code": "3596",
+    "name": "智易",
+    "market": "TWSE",
+    "foreignRank": 34,
+    "trustRank": 22,
+    "foreignAmt": 409402983,
+    "trustAmt": 616793538,
+    "close": 208.0,
+    "cashDiv": true,
+    "cashDivAmt": 9.0,
+    "divYear": 2025
+  },
+  {
+    "code": "5388",
+    "name": "中磊",
+    "market": "TWSE",
+    "foreignRank": 9,
+    "trustRank": 48,
+    "foreignAmt": 2174000920,
+    "trustAmt": 94787512,
+    "close": 102.0,
+    "cashDiv": true,
+    "cashDivAmt": 2.5,
+    "divYear": 2025
+  }
+]
