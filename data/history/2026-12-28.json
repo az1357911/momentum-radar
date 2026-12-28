@@ -1,0 +1,28 @@
+[
+  {
+    "code": "2464",
+    "name": "盟立",
+    "market": "TWSE",
+    "foreignRank": 41,
+    "trustRank": 49,
+    "foreignAmt": 248940048,
+    "trustAmt": 142844593,
+    "close": 193.0,
+    "cashDiv": true,
+    "cashDivAmt": 0.5,
+    "divYear": 2025
+  },
+  {
+    "code": "5388",
+    "name": "中磊",
+    "market": "TWSE",
+    "foreignRank": 14,
+    "trustRank": 97,
+    "foreignAmt": 619722208,
+    "trustAmt": 12874024,
+    "close": 112.5,
+    "cashDiv": true,
+    "cashDivAmt": 2.5,
+    "divYear": 2025
+  }
+]
