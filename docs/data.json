@@ -1,39 +1,26 @@
 {
-  "generatedAt": "2026-12-29 04:31",
-  "refDate": "2026-12-28",
+  "generatedAt": "2026-12-30 01:42",
+  "refDate": "2026-12-29",
   "windowDates": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "today": [
     {
-      "code": "2464",
-      "name": "盟立",
+      "code": "6446",
+      "name": "藥華藥",
       "market": "TWSE",
-      "foreignRank": 41,
-      "trustRank": 49,
-      "foreignAmt": 248940048,
-      "trustAmt": 142844593,
-      "close": 193.0,
-      "cashDiv": true,
-      "cashDivAmt": 0.5,
-      "divYear": 2025
-    },
-    {
-      "code": "5388",
-      "name": "中磊",
-      "market": "TWSE",
-      "foreignRank": 14,
-      "trustRank": 97,
-      "foreignAmt": 619722208,
-      "trustAmt": 12874024,
-      "close": 112.5,
-      "cashDiv": true,
-      "cashDivAmt": 2.5,
-      "divYear": 2025
+      "foreignRank": 38,
+      "trustRank": 51,
+      "foreignAmt": 283158507,
+      "trustAmt": 120019873,
+      "close": 1460.0,
+      "cashDiv": false,
+      "cashDivAmt": 0,
+      "divYear": 2019
     }
   ],
   "streak": [
@@ -42,12 +29,12 @@
       "name": "藥華藥",
       "market": "TWSE",
       "days": [
-        "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-29"
       ],
-      "lastClose": 1440.0,
+      "lastClose": 1460.0,
       "cashDiv": false,
       "cashDivAmt": 0,
       "count": 4
@@ -67,32 +54,6 @@
       "count": 3
     },
     {
-      "code": "2412",
-      "name": "中華電",
-      "market": "TWSE",
-      "days": [
-        "2026-12-21",
-        "2026-12-22"
-      ],
-      "lastClose": 172.5,
-      "cashDiv": true,
-      "cashDivAmt": 5.2,
-      "count": 2
-    },
-    {
-      "code": "3227",
-      "name": "原相",
-      "market": "TPEx",
-      "days": [
-        "2026-12-21",
-        "2026-12-22"
-      ],
-      "lastClose": 209.5,
-      "cashDiv": true,
-      "cashDivAmt": 8.48,
-      "count": 2
-    },
-    {
       "code": "3596",
       "name": "智易",
       "market": "TWSE",
@@ -106,6 +67,18 @@
       "count": 2
     },
     {
+      "code": "2412",
+      "name": "中華電",
+      "market": "TWSE",
+      "days": [
+        "2026-12-22"
+      ],
+      "lastClose": 172.5,
+      "cashDiv": true,
+      "cashDivAmt": 5.2,
+      "count": 1
+    },
+    {
       "code": "2207",
       "name": "和泰車",
       "market": "TWSE",
@@ -115,6 +88,18 @@
       "lastClose": 569.0,
       "cashDiv": true,
       "cashDivAmt": 20.0,
+      "count": 1
+    },
+    {
+      "code": "3227",
+      "name": "原相",
+      "market": "TPEx",
+      "days": [
+        "2026-12-22"
+      ],
+      "lastClose": 209.5,
+      "cashDiv": true,
+      "cashDivAmt": 8.48,
       "count": 1
     },
     {
@@ -130,5 +115,5 @@
       "count": 1
     }
   ],
-  "totalRecords": 119
+  "totalRecords": 120
 }

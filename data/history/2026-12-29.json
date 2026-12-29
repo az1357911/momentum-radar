@@ -1,0 +1,15 @@
+[
+  {
+    "code": "6446",
+    "name": "藥華藥",
+    "market": "TWSE",
+    "foreignRank": 38,
+    "trustRank": 51,
+    "foreignAmt": 283158507,
+    "trustAmt": 120019873,
+    "close": 1460.0,
+    "cashDiv": false,
+    "cashDivAmt": 0,
+    "divYear": 2019
+  }
+]
