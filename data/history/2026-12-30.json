@@ -1,0 +1,54 @@
+[
+  {
+    "code": "2603",
+    "name": "長榮",
+    "market": "TWSE",
+    "foreignRank": 1,
+    "trustRank": 18,
+    "foreignAmt": 1488797053,
+    "trustAmt": 312672660,
+    "close": 269.5,
+    "cashDiv": true,
+    "cashDivAmt": 16.0,
+    "divYear": 2025
+  },
+  {
+    "code": "6416",
+    "name": "瑞祺電通",
+    "market": "TWSE",
+    "foreignRank": 65,
+    "trustRank": 29,
+    "foreignAmt": 58413659,
+    "trustAmt": 194865297,
+    "close": 220.5,
+    "cashDiv": true,
+    "cashDivAmt": 2.8,
+    "divYear": 2025
+  },
+  {
+    "code": "2618",
+    "name": "長榮航",
+    "market": "TWSE",
+    "foreignRank": 60,
+    "trustRank": 61,
+    "foreignAmt": 68940859,
+    "trustAmt": 44661731,
+    "close": 47.5,
+    "cashDiv": true,
+    "cashDivAmt": 2.0,
+    "divYear": 2025
+  },
+  {
+    "code": "2006",
+    "name": "東和鋼鐵",
+    "market": "TWSE",
+    "foreignRank": 42,
+    "trustRank": 100,
+    "foreignAmt": 104242803,
+    "trustAmt": 6259150,
+    "close": 91.3,
+    "cashDiv": true,
+    "cashDivAmt": 4.3,
+    "divYear": 2025
+  }
+]
