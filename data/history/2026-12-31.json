@@ -1,0 +1,67 @@
+[
+  {
+    "code": "2345",
+    "name": "智邦",
+    "market": "TWSE",
+    "foreignRank": 14,
+    "trustRank": 14,
+    "foreignAmt": 520510456,
+    "trustAmt": 865120168,
+    "close": 1875.0,
+    "cashDiv": true,
+    "cashDivAmt": 15.0,
+    "divYear": 2025
+  },
+  {
+    "code": "6285",
+    "name": "啟碁",
+    "market": "TWSE",
+    "foreignRank": 26,
+    "trustRank": 32,
+    "foreignAmt": 388984492,
+    "trustAmt": 324544425,
+    "close": 288.0,
+    "cashDiv": true,
+    "cashDivAmt": 4.3,
+    "divYear": 2025
+  },
+  {
+    "code": "6690",
+    "name": "安碁資訊",
+    "market": "TPEx",
+    "foreignRank": 28,
+    "trustRank": 51,
+    "foreignAmt": 343628830,
+    "trustAmt": 111331050,
+    "close": 449.5,
+    "cashDiv": true,
+    "cashDivAmt": 3.3,
+    "divYear": 2020
+  },
+  {
+    "code": "6214",
+    "name": "精誠",
+    "market": "TWSE",
+    "foreignRank": 44,
+    "trustRank": 53,
+    "foreignAmt": 170242199,
+    "trustAmt": 89389144,
+    "close": 259.0,
+    "cashDiv": true,
+    "cashDivAmt": 6.0,
+    "divYear": 2025
+  },
+  {
+    "code": "2464",
+    "name": "盟立",
+    "market": "TWSE",
+    "foreignRank": 78,
+    "trustRank": 20,
+    "foreignAmt": 76222369,
+    "trustAmt": 580719025,
+    "close": 207.5,
+    "cashDiv": true,
+    "cashDivAmt": 0.5,
+    "divYear": 2025
+  }
+]

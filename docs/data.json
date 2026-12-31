@@ -1,64 +1,77 @@
 {
-  "generatedAt": "2026-12-31 05:23",
-  "refDate": "2026-12-30",
+  "generatedAt": "2027-01-01 01:39",
+  "refDate": "2026-12-31",
   "windowDates": [
-    "2026-12-23",
     "2026-12-24",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "today": [
     {
-      "code": "2603",
-      "name": "長榮",
+      "code": "2345",
+      "name": "智邦",
       "market": "TWSE",
-      "foreignRank": 1,
-      "trustRank": 18,
-      "foreignAmt": 1488797053,
-      "trustAmt": 312672660,
-      "close": 269.5,
+      "foreignRank": 14,
+      "trustRank": 14,
+      "foreignAmt": 520510456,
+      "trustAmt": 865120168,
+      "close": 1875.0,
       "cashDiv": true,
-      "cashDivAmt": 16.0,
+      "cashDivAmt": 15.0,
       "divYear": 2025
     },
     {
-      "code": "6416",
-      "name": "瑞祺電通",
+      "code": "6285",
+      "name": "啟碁",
       "market": "TWSE",
-      "foreignRank": 65,
-      "trustRank": 29,
-      "foreignAmt": 58413659,
-      "trustAmt": 194865297,
-      "close": 220.5,
-      "cashDiv": true,
-      "cashDivAmt": 2.8,
-      "divYear": 2025
-    },
-    {
-      "code": "2618",
-      "name": "長榮航",
-      "market": "TWSE",
-      "foreignRank": 60,
-      "trustRank": 61,
-      "foreignAmt": 68940859,
-      "trustAmt": 44661731,
-      "close": 47.5,
-      "cashDiv": true,
-      "cashDivAmt": 2.0,
-      "divYear": 2025
-    },
-    {
-      "code": "2006",
-      "name": "東和鋼鐵",
-      "market": "TWSE",
-      "foreignRank": 42,
-      "trustRank": 100,
-      "foreignAmt": 104242803,
-      "trustAmt": 6259150,
-      "close": 91.3,
+      "foreignRank": 26,
+      "trustRank": 32,
+      "foreignAmt": 388984492,
+      "trustAmt": 324544425,
+      "close": 288.0,
       "cashDiv": true,
       "cashDivAmt": 4.3,
+      "divYear": 2025
+    },
+    {
+      "code": "6690",
+      "name": "安碁資訊",
+      "market": "TPEx",
+      "foreignRank": 28,
+      "trustRank": 51,
+      "foreignAmt": 343628830,
+      "trustAmt": 111331050,
+      "close": 449.5,
+      "cashDiv": true,
+      "cashDivAmt": 3.3,
+      "divYear": 2020
+    },
+    {
+      "code": "6214",
+      "name": "精誠",
+      "market": "TWSE",
+      "foreignRank": 44,
+      "trustRank": 53,
+      "foreignAmt": 170242199,
+      "trustAmt": 89389144,
+      "close": 259.0,
+      "cashDiv": true,
+      "cashDivAmt": 6.0,
+      "divYear": 2025
+    },
+    {
+      "code": "2464",
+      "name": "盟立",
+      "market": "TWSE",
+      "foreignRank": 78,
+      "trustRank": 20,
+      "foreignAmt": 76222369,
+      "trustAmt": 580719025,
+      "close": 207.5,
+      "cashDiv": true,
+      "cashDivAmt": 0.5,
       "divYear": 2025
     }
   ],
@@ -68,40 +81,25 @@
       "name": "藥華藥",
       "market": "TWSE",
       "days": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-29"
       ],
       "lastClose": 1460.0,
       "cashDiv": false,
       "cashDivAmt": 0,
-      "count": 3
+      "count": 2
     },
     {
       "code": "5388",
       "name": "中磊",
       "market": "TWSE",
       "days": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-28"
       ],
       "lastClose": 112.5,
       "cashDiv": true,
       "cashDivAmt": 2.5,
-      "count": 3
-    },
-    {
-      "code": "3596",
-      "name": "智易",
-      "market": "TWSE",
-      "days": [
-        "2026-12-23",
-        "2026-12-24"
-      ],
-      "lastClose": 208.0,
-      "cashDiv": true,
-      "cashDivAmt": 9.0,
       "count": 2
     },
     {
@@ -109,11 +107,24 @@
       "name": "盟立",
       "market": "TWSE",
       "days": [
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-31"
       ],
-      "lastClose": 193.0,
+      "lastClose": 207.5,
       "cashDiv": true,
       "cashDivAmt": 0.5,
+      "count": 2
+    },
+    {
+      "code": "3596",
+      "name": "智易",
+      "market": "TWSE",
+      "days": [
+        "2026-12-24"
+      ],
+      "lastClose": 208.0,
+      "cashDiv": true,
+      "cashDivAmt": 9.0,
       "count": 1
     },
     {
@@ -163,7 +174,55 @@
       "cashDiv": true,
       "cashDivAmt": 4.3,
       "count": 1
+    },
+    {
+      "code": "2345",
+      "name": "智邦",
+      "market": "TWSE",
+      "days": [
+        "2026-12-31"
+      ],
+      "lastClose": 1875.0,
+      "cashDiv": true,
+      "cashDivAmt": 15.0,
+      "count": 1
+    },
+    {
+      "code": "6285",
+      "name": "啟碁",
+      "market": "TWSE",
+      "days": [
+        "2026-12-31"
+      ],
+      "lastClose": 288.0,
+      "cashDiv": true,
+      "cashDivAmt": 4.3,
+      "count": 1
+    },
+    {
+      "code": "6690",
+      "name": "安碁資訊",
+      "market": "TPEx",
+      "days": [
+        "2026-12-31"
+      ],
+      "lastClose": 449.5,
+      "cashDiv": true,
+      "cashDivAmt": 3.3,
+      "count": 1
+    },
+    {
+      "code": "6214",
+      "name": "精誠",
+      "market": "TWSE",
+      "days": [
+        "2026-12-31"
+      ],
+      "lastClose": 259.0,
+      "cashDiv": true,
+      "cashDivAmt": 6.0,
+      "count": 1
     }
   ],
-  "totalRecords": 121
+  "totalRecords": 122
 }
